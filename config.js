@@ -213,8 +213,10 @@ window.CATIMOR_NATURAL_CONFIG = {
     opciones: [
       {
         id: "250g",
+        tamanoAnterior: "227 g",
         tamano: "250 g",
         moneda: "L",
+        precioAnterior: "245",
         precio: "215",
         etiquetaPrecio: "Precio promocional temporal",
         botonTexto: "Consultar por 250 g",
@@ -223,8 +225,10 @@ window.CATIMOR_NATURAL_CONFIG = {
       },
       {
         id: "500g",
+        tamanoAnterior: "454 g",
         tamano: "500 g",
         moneda: "L",
+        precioAnterior: "420",
         precio: "395",
         etiquetaPrecio: "Precio promocional temporal",
         botonTexto: "Consultar por 500 g",

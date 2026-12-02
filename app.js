@@ -226,14 +226,35 @@
       pres.opciones.forEach(function (opt) {
         const card = document.querySelector('.presentation-card[data-presentation-id="' + opt.id + '"]');
         if (!card) return;
+        const oldWeightEl = card.querySelector(".presentation-weight-old");
         const weightEl = card.querySelector(".presentation-weight");
         const tagEl = card.querySelector(".presentation-price-tag");
+        const oldPriceEl = card.querySelector(".presentation-price-old");
         const priceEl = card.querySelector(".presentation-price");
         const btnEl = card.querySelector("a.btn");
         const btnTextEl = btnEl ? btnEl.querySelector("span") : null;
 
+        if (oldWeightEl) {
+          if (opt.tamanoAnterior) {
+            oldWeightEl.textContent = opt.tamanoAnterior;
+            oldWeightEl.setAttribute("aria-label", "Peso anterior " + opt.tamanoAnterior);
+            oldWeightEl.hidden = false;
+          } else {
+            oldWeightEl.hidden = true;
+          }
+        }
         if (weightEl && opt.tamano) weightEl.textContent = opt.tamano;
         if (tagEl && opt.etiquetaPrecio) tagEl.textContent = opt.etiquetaPrecio;
+        if (oldPriceEl) {
+          if (opt.precioAnterior) {
+            const oldText = (opt.moneda || "L") + opt.precioAnterior;
+            oldPriceEl.textContent = oldText;
+            oldPriceEl.setAttribute("aria-label", "Precio anterior " + oldText);
+            oldPriceEl.hidden = false;
+          } else {
+            oldPriceEl.hidden = true;
+          }
+        }
         if (priceEl && opt.precio) priceEl.textContent = (opt.moneda || "L") + opt.precio;
         if (btnTextEl && opt.botonTexto) btnTextEl.textContent = opt.botonTexto;
         if (btnEl && contacto.whatsappNumero && opt.whatsappMensaje) {
