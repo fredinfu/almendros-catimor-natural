@@ -30,7 +30,19 @@ window.CATIMOR_NATURAL_CONFIG = {
       "Sticker ilustrado de Catimor de @almendroscoffeeco: gato con gafas y chaqueta azul petróleo junto a la ventana mirando la ciudad bajo el cielo naranja",
     ramaBotanica: "./assets/coffee-branch.png",
     ramaBotanicaAlt:
-      "Grabado botánico oficial de rama de cafeto de Almendros Coffee Co."
+      "Grabado botánico oficial de rama de cafeto de Almendros Coffee Co.",
+    lifestyle: "./assets/catimor-lifestyle.jpg",
+    lifestyleAlt:
+      "Bolsa real de Catimor Natural de Almendros Coffee Co. sostenida en mano entre hojas de cafetal",
+    detalleEmpaque: "./assets/catimor-detail.jpg",
+    detalleEmpaqueAlt:
+      "Detalle de la etiqueta ilustrada de Catimor Natural sobre la bolsa real en mármol blanco",
+    granosSticker: "./assets/catimor-beans-sticker.jpg",
+    granosStickerAlt:
+      "Bolsa abierta de Catimor Natural mostrando los granos tostados y el sticker coleccionable de la ventana",
+    packshot: "./assets/catimor-packshot.jpg",
+    packshotAlt:
+      "Fotografía de estudio de la bolsa física de pie de Catimor Natural de Almendros Coffee Co."
   },
 
   // 3. INFORMACIÓN OFICIAL DE CONTACTO Y MENSAJES DE WHATSAPP
@@ -106,7 +118,8 @@ window.CATIMOR_NATURAL_CONFIG = {
     region: "San Luis, Comayagua, Honduras",
     productor: "Fernando Padilla",
     altitud: "1,250–1,300 msnm",
-    cosecha: "2026"
+    cosecha: "2026",
+    selloTrazabilidad: "Producido en San Luis, transformado en Tegucigalpa"
   },
 
   // 7. MÉTODOS DE PREPARACIÓN
@@ -164,7 +177,31 @@ window.CATIMOR_NATURAL_CONFIG = {
     ]
   },
 
-  // 9. PRESENTACIONES Y PRECIOS DE VENTA
+  // 9. GALERÍA EDITORIAL REAL (LA EDICIÓN EN TUS MANOS)
+  galeriaEdicion: {
+    eyebrow: "Fotografía real del lote",
+    titulo: "La edición en tus manos",
+    subtitulo: "Así se ve la bolsa física, el grano tostado y el sticker de esta cosecha 2026.",
+    fotos: [
+      {
+        id: "lifestyle",
+        titulo: "En mano",
+        pie: "Presentación física de Catimor Natural lista para acompañarte."
+      },
+      {
+        id: "detalle",
+        titulo: "Etiqueta e identidad",
+        pie: "Acabado impreso con la ilustración original y Finca Los Almendros."
+      },
+      {
+        id: "granos",
+        titulo: "Grano y sticker",
+        pie: "Grano entero de tueste medio junto al sticker coleccionable de la ventana."
+      }
+    ]
+  },
+
+  // 10. PRESENTACIONES Y PRECIOS DE VENTA
   presentaciones: {
     eyebrow: "Llevate tu Catimor",
     titulo: "¿Listo para probarlo en casa?",

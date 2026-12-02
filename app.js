@@ -29,33 +29,29 @@
     const orig = config.origen || {};
     const prep = config.preparacion || {};
     const hist = config.historiaIlustrada || {};
+    const gal = config.galeriaEdicion || {};
     const pres = config.presentaciones || {};
 
     // Imágenes centralizadas
-    if (imgs.logo) {
-      document.querySelectorAll('[data-config-img="logo"]').forEach(function (el) {
-        el.setAttribute("src", imgs.logo);
-        if (imgs.logoAlt) el.setAttribute("alt", imgs.logoAlt);
+    const imgBindings = [
+      ["logo", imgs.logo, imgs.logoAlt],
+      ["etiqueta", imgs.etiqueta, imgs.etiquetaAlt],
+      ["sticker", imgs.sticker, imgs.stickerAlt],
+      ["ramaBotanica", imgs.ramaBotanica, imgs.ramaBotanicaAlt],
+      ["lifestyle", imgs.lifestyle, imgs.lifestyleAlt],
+      ["detalleEmpaque", imgs.detalleEmpaque, imgs.detalleEmpaqueAlt],
+      ["granosSticker", imgs.granosSticker, imgs.granosStickerAlt],
+      ["packshot", imgs.packshot, imgs.packshotAlt]
+    ];
+
+    imgBindings.forEach(function (pair) {
+      const key = pair[0], src = pair[1], alt = pair[2];
+      if (!src) return;
+      document.querySelectorAll('[data-config-img="' + key + '"]').forEach(function (el) {
+        el.setAttribute("src", src);
+        if (alt) el.setAttribute("alt", alt);
       });
-    }
-    if (imgs.etiqueta) {
-      document.querySelectorAll('[data-config-img="etiqueta"]').forEach(function (el) {
-        el.setAttribute("src", imgs.etiqueta);
-        if (imgs.etiquetaAlt) el.setAttribute("alt", imgs.etiquetaAlt);
-      });
-    }
-    if (imgs.sticker) {
-      document.querySelectorAll('[data-config-img="sticker"]').forEach(function (el) {
-        el.setAttribute("src", imgs.sticker);
-        if (imgs.stickerAlt) el.setAttribute("alt", imgs.stickerAlt);
-      });
-    }
-    if (imgs.ramaBotanica) {
-      document.querySelectorAll('[data-config-img="ramaBotanica"]').forEach(function (el) {
-        el.setAttribute("src", imgs.ramaBotanica);
-        if (imgs.ramaBotanicaAlt) el.setAttribute("alt", imgs.ramaBotanicaAlt);
-      });
-    }
+    });
 
     // Textos simples
     const textBindings = {
@@ -85,6 +81,7 @@
       origenRegion: orig.region,
       origenProductor: orig.productor,
       origenCosecha: orig.cosecha,
+      selloTrazabilidad: orig.selloTrazabilidad,
 
       prepTitulo: prep.titulo,
       prepSubtitulo: prep.subtitulo,
@@ -93,6 +90,10 @@
       historiaTitulo: hist.titulo,
       relatoIntro: hist.relatoIntro,
       captionSticker: hist.captionSticker,
+
+      galeriaEyebrow: gal.eyebrow,
+      galeriaTitulo: gal.titulo,
+      galeriaSubtitulo: gal.subtitulo,
 
       presentacionesEyebrow: pres.eyebrow,
       presentacionesTitulo: pres.titulo,
