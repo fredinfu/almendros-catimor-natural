@@ -209,6 +209,18 @@
       });
     }
 
+    // Galería editorial
+    if (Array.isArray(gal.fotos)) {
+      gal.fotos.forEach(function (foto) {
+        const card = document.querySelector('.gallery-card[data-gallery-id="' + foto.id + '"]');
+        if (!card) return;
+        const titleEl = card.querySelector(".gallery-title");
+        const textEl = card.querySelector(".gallery-text");
+        if (titleEl && foto.titulo) titleEl.textContent = foto.titulo;
+        if (textEl && foto.pie) textEl.textContent = foto.pie;
+      });
+    }
+
     // Presentaciones 250 g y 500 g
     if (Array.isArray(pres.opciones)) {
       pres.opciones.forEach(function (opt) {

@@ -191,7 +191,7 @@ window.CATIMOR_NATURAL_CONFIG = {
       {
         id: "detalle",
         titulo: "Etiqueta e identidad",
-        pie: "Acabado impreso con la ilustración original y Finca Los Almendros."
+        pie: "Artes exclusivos de la dirección creativa de Almendros junto a un café de origen de Finca Los Almendros."
       },
       {
         id: "granos",
@@ -216,7 +216,7 @@ window.CATIMOR_NATURAL_CONFIG = {
         tamano: "250 g",
         moneda: "L",
         precio: "215",
-        etiquetaPrecio: "Precio de venta",
+        etiquetaPrecio: "Precio promocional temporal",
         botonTexto: "Consultar por 250 g",
         whatsappMensaje:
           "Hola, me interesa una bolsa de Catimor Natural de 250 g. ¿Tienen disponibilidad y hacen envíos a mi ciudad?"
@@ -226,7 +226,7 @@ window.CATIMOR_NATURAL_CONFIG = {
         tamano: "500 g",
         moneda: "L",
         precio: "395",
-        etiquetaPrecio: "Precio de venta",
+        etiquetaPrecio: "Precio promocional temporal",
         botonTexto: "Consultar por 500 g",
         whatsappMensaje:
           "Hola, me interesa una bolsa de Catimor Natural de 500 g. ¿Tienen disponibilidad y hacen envíos a mi ciudad?"
